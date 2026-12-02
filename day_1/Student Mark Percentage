@@ -1,0 +1,4 @@
+marks_obtained = int(input())
+total = int(input())
+percentage = (marks_obtained/total)*100
+print("percentage ",percentage)
