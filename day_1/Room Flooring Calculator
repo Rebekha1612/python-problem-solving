@@ -1,0 +1,6 @@
+l = float(input())
+w = float(input())
+area = l *w
+perimeter = 2*(l+w)
+print(f"area:{area:.2f}")
+print(f"permimeter:{perimeter:.2f}")
