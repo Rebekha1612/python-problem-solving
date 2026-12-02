@@ -1,0 +1,13 @@
+name = input()
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+e = int(input())
+
+total = a + b + c + d + e
+average = total / 5
+
+print("Student Name:", name)
+print("Total Marks:", total)
+print("Average Marks:", format(average, ".2f"))
