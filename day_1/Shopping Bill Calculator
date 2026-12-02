@@ -1,4 +1,4 @@
- price1 = int(input())
+price1 = int(input())
 price2 = int(input())
 total = price1+price2
 print(max(price1,price2))
