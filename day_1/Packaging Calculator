@@ -1,0 +1,6 @@
+total_item = int(input())
+capacity = int(input())
+box = (total_item//capacity)
+if total_item % capacity != 0:
+    box+=1
+print(box)
