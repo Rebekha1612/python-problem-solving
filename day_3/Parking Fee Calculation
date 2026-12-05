@@ -1,0 +1,9 @@
+n = int(input())
+park_fee = 0
+if n <= 2:
+    park_fee = 30 * n
+elif n <= 5:
+    park_fee = 60 + ((n - 2) * 50)
+else:
+    park_fee = 60 + (3 * 50) + ((n - 5) * 40)
+print(f"Parking Fee: Rs. {park_fee}")
