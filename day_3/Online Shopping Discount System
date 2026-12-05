@@ -1,0 +1,14 @@
+amount = int(input())
+if amount > 10000:
+  discount = 20
+elif amount > 5000 and amount <= 10000:
+  discount = 10
+elif amount >= 2000 and amount <= 5000:
+  discount = 5
+else:
+  discount = 0 
+dis_amt =((amount/100)*discount)
+print(f"Discount Amount: {dis_amt:.2f}")
+final_bill = amount - dis_amt
+print(f"Final Bill: {final_bill:.2f}")
+  
