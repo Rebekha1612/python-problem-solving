@@ -1,0 +1,15 @@
+deposit_amount = int(input())
+if deposit_amount > 0:
+  if deposit_amount > 500000:
+    interest = 8
+  elif 500000 >= deposit_amount >= 200000:
+    interest = 6
+  elif 199999  >= deposit_amount >= 50000:
+    interest = 4 
+  else:
+    interest = 2
+  annual_interest = (deposit_amount)*(interest/100)
+  mat_amt = deposit_amount + annual_interest
+  print(f"Annual Interest: Rs. {annual_interest:.2f}")
+  print(f"Maturity Amount: Rs. {mat_amt:.2f}")
+  
