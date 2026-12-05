@@ -1,0 +1,16 @@
+age = int(input())
+ticket_price = int(input())
+if age>= 0 and ticket_price > 0:
+  if age < 12:
+    discount = 50
+  elif age >= 12 and age <= 25:
+    discount = 20
+  elif age >= 26 and age <= 59:
+    discount = 0  
+  else:
+    discount = 30
+discount_price = (ticket_price/100) * discount
+final_price = ticket_price - discount_price
+print(f"Discount: Rs. {discount_price:.1f}")
+print(f"Final Ticket Price: Rs. {final_price:.1f}")
+
