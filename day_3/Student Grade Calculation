@@ -1,0 +1,26 @@
+mark1 = int(input())
+mark2 = int(input())
+mark3 = int(input())
+mark4 = int(input())
+mark5 = int(input())
+
+total_marks = mark1+mark2+mark3+mark4+mark5
+average = (total_marks/5)
+
+print(f"Total Marks: {total_marks}")
+print(f"Average Marks: {average:.2f}")
+
+if average >= 90 and average <= 100:
+  print("Grade: A")
+elif average >= 80 and average < 90:
+  print("Grade: B")
+elif average >= 70 and average < 80:
+   print("Grade: C")
+elif average >= 60 and average < 70:
+  print("Grade: D")
+elif average >= 50 and average < 60:
+  print("Grade: E")
+else:
+  print("Grade: Fail")
+
+  
