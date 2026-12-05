@@ -1,0 +1,15 @@
+salary = int(input())
+exp = float(input())
+if salary > 0 and exp >= 0:
+  if exp > 10:
+    bonus = 20
+  elif 10 >= exp >= 6:
+   bonus=15
+  elif 5 >= exp >= 3:
+   bonus=10
+  else:
+    bonus=5
+bonus_per = salary * (bonus/100)
+bonus_amt = salary + bonus_per
+print(f"Bonus: Rs. {bonus_per:.1f}")
+print(f"Final Salary: Rs. {bonus_amt:.1f}")
