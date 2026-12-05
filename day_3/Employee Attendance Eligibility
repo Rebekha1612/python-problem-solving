@@ -1,0 +1,14 @@
+total_working_days = int(input())
+present_days = float(input())
+per_att = (present_days / total_working_days) * 100
+print(f"Attendance Percentage: {per_att:.2f}%")
+
+if per_att >= 95:
+  print("Excellent Attendance")
+elif  per_att >= 85:
+  print("Good Attendance")
+elif  per_att >= 75:
+ print("Eligible for Examination")
+else:
+  print("Not Eligible")
+      
