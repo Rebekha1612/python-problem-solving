@@ -1,0 +1,18 @@
+acc_balance = int(input())
+withdraw_amt = int(input())
+if acc_balance > 0:
+  if withdraw_amt > 0:
+    if withdraw_amt % 100 == 0:
+      if withdraw_amt > acc_balance:
+        print("Insufficient balance")
+      elif acc_balance - withdraw_amt >= 1000:
+        rem_balance = acc_balance - withdraw_amt
+        print(f"Remaining Balance: {rem_balance}")
+      else:
+        print("Minimum balance of Rs. 1000 must be maintained")
+    else:
+      print("Withdrawal amount must be a multiple of 100")
+  else:
+    print("Invalid withdrawal amount")
+else:
+  print("Insufficient balance")
