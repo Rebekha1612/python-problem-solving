@@ -1,0 +1,9 @@
+n = input()
+freq = [0] * 10
+for i in n:
+    freq[int(i)] += 1
+max_freq = max(freq)
+for i in range(10):
+    if freq[i] == max_freq:
+        print(i)
+        break
