@@ -1,0 +1,5 @@
+string=input()
+length=len(string)
+mid=length//2
+a=length-1
+print(f"{string[0]} {string[mid]} {string[a]}")
