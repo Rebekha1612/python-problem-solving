@@ -1,0 +1,16 @@
+num = int(input())
+temp = num
+largest = -1
+while num>0:
+    val = num%10
+    num = num//10
+    count =0
+    check = temp
+    while check>0:
+        digit=check%10
+        if digit == val:
+            count=count+1
+        check = check//10
+    if count>=2 and val >largest:
+        largest=val
+print(largest)
