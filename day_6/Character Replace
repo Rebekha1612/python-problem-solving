@@ -1,0 +1,4 @@
+string=input()
+letter=input()
+name=input()
+print(string.replace(letter,name))
