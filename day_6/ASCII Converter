@@ -1,0 +1,15 @@
+t = int(input())
+for i in range(t):
+    op = input()
+    s = input()
+
+    if op == "ENCODE":
+        for c in s:
+            print(ord(c), end=" ")
+        print()
+
+    elif op == "DECODE":
+        nums = s.split()
+        for n in nums:
+            print(chr(int(n)), end="")
+        print()
