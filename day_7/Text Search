@@ -1,0 +1,14 @@
+para=input().lower()
+word=input().lower()
+count=0
+found=False
+for i in range(len(para)-len(word)+1):
+  if para[i:i+len(word)]==word:
+    if (i == 0 or not para[i-1].isalnum()) and (i+len(word) == len(para) or not para[i+len(word)].isalnum()):
+      found=True
+      count+=1
+if found:
+  print("Found: Yes")
+else:
+  print("Found: No")
+print("Occurrences:", count)
