@@ -1,0 +1,7 @@
+string=input()
+value=input()
+res=""
+for i in string:
+  if i!=value:
+    res=res+i
+print(res)
