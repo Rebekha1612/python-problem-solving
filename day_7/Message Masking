@@ -1,0 +1,8 @@
+num = input()
+
+if len(num) > 4:
+    result = "*" * (len(num) - 4) + num[-4:]
+else:
+    result = num
+
+print(result)
