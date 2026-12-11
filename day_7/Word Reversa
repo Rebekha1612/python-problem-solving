@@ -1,0 +1,5 @@
+string=input()
+list_1=string.split()
+for word in list_1:
+  print(word[::-1],end=" ")
+  
