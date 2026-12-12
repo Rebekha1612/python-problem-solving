@@ -1,0 +1,8 @@
+size=int(input())
+li=list(map(int,input().split()))
+target=int(input())
+list2=[]
+for i in li:
+  if target!=i:
+    list2.append(i)
+print(*list2)
