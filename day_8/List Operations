@@ -1,0 +1,11 @@
+n=int(input())
+li=list(map(int,input().split()))
+add=int(input())
+li.append(add)
+val,pos=map(int,input().split())
+li.insert(pos,val)
+remove=int(input())
+li.remove(remove)
+for i in li:
+  print(i,end=" ")
+  
