@@ -1,0 +1,12 @@
+size=int(input())
+li=list(map(int,input().split()))
+li1=[]
+li2=[]
+for i in li:
+  if i > 0:
+    li1.append(i)
+  elif i < 0:
+    li2.append(i)
+print(*li1)
+print(*li2)
+  
